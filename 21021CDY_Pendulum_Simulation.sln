@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31129.286
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "21021CDY_Pendulum_Simulation", "21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation.vcxproj", "{FC518971-4495-4254-B1FD-0CC015F66989}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "SetUp_Pendulum", "SetUp_Pendulum\SetUp_Pendulum.vdproj", "{46A2A942-78EB-4181-90D9-5912862304CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC518971-4495-4254-B1FD-0CC015F66989}.Debug|x64.ActiveCfg = Debug|x64
+		{FC518971-4495-4254-B1FD-0CC015F66989}.Debug|x64.Build.0 = Debug|x64
+		{FC518971-4495-4254-B1FD-0CC015F66989}.Debug|x86.ActiveCfg = Debug|Win32
+		{FC518971-4495-4254-B1FD-0CC015F66989}.Debug|x86.Build.0 = Debug|Win32
+		{FC518971-4495-4254-B1FD-0CC015F66989}.Release|x64.ActiveCfg = Release|x64
+		{FC518971-4495-4254-B1FD-0CC015F66989}.Release|x64.Build.0 = Release|x64
+		{FC518971-4495-4254-B1FD-0CC015F66989}.Release|x86.ActiveCfg = Release|Win32
+		{FC518971-4495-4254-B1FD-0CC015F66989}.Release|x86.Build.0 = Release|Win32
+		{46A2A942-78EB-4181-90D9-5912862304CA}.Debug|x64.ActiveCfg = Debug
+		{46A2A942-78EB-4181-90D9-5912862304CA}.Debug|x86.ActiveCfg = Debug
+		{46A2A942-78EB-4181-90D9-5912862304CA}.Release|x64.ActiveCfg = Release
+		{46A2A942-78EB-4181-90D9-5912862304CA}.Release|x86.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4F9C900B-272C-4E22-BE0F-E577F29F20A3}
+	EndGlobalSection
+EndGlobal

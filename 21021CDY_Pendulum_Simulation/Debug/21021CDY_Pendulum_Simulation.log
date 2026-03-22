@@ -1,0 +1,9 @@
+﻿  21021CDY_Pendulum_Simulation.cpp
+  Object.cpp
+  Scene.cpp
+  WindowSystem.cpp
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(116,3): warning C4060: switch문에 'case' 또는 'default' 레이블이 없습니다.
+  코드를 생성하고 있습니다...
+Object.obj : error LNK2019: "public: __thiscall Vector2<int>::Vector2<int>(void)" (??0?$Vector2@H@@QAE@XZ)"private: void __thiscall Object::Initialize(void)" (?Initialize@Object@@AAEXXZ) 함수에서 참조되는 확인할 수 없는 외부 기호
+Object.obj : error LNK2019: "public: __thiscall Vector2<float>::Vector2<float>(void)" (??0?$Vector2@M@@QAE@XZ)"private: void __thiscall Object::Initialize(void)" (?Initialize@Object@@AAEXXZ) 함수에서 참조되는 확인할 수 없는 외부 기호
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\Debug\21021CDY_Pendulum_Simulation.exe : fatal error LNK1120: 2개의 확인할 수 없는 외부 참조입니다.

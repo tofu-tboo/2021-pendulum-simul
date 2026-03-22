@@ -1,0 +1,278 @@
+﻿  21021CDY_Pendulum_Simulation.cpp
+  CInput.cpp
+  Gravity.cpp
+  Pendulum.cpp
+  Rope.cpp
+  Scene.cpp
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\Scene.cpp(15,48): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\Scene.cpp(15,29): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\Scene.cpp(31,74): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\Scene.cpp(31,41): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+  Vector2.cpp
+  WindowSystem.cpp
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(279,23): warning C4244: '인수': 'int'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(473,35): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(473,26): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(474,42): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(474,27): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(475,91): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(475,72): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(475,53): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(475,34): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(484,35): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(484,26): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(485,47): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(485,27): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(486,111): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(486,87): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(486,63): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(486,39): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(494,35): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(494,26): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(495,47): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(495,27): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(496,111): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(496,87): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(496,63): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(496,39): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(505,35): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(505,26): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(506,52): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(506,27): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(507,131): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(507,102): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(507,73): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(507,44): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(515,35): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(515,26): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(516,53): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(516,27): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(517,135): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(517,105): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(517,75): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(517,45): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(529,49): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(529,29): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(530,71): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(530,39): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(531,159): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(531,123): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(531,87): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(531,51): warning C4244: '인수': 'T'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+          with
+          [
+              T=float
+          ]
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(545,20): warning C4244: '인수': 'WPARAM'에서 'unsigned int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\WindowSystem.cpp(548,18): warning C4244: '인수': 'WPARAM'에서 'unsigned int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  Previous IPDB not found, fall back to full compilation.
+  코드를 생성하고 있습니다.
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\Pendulum.cpp(76): warning C4172: 지역 변수 또는 임시: pos의 주소를 반환하고 있습니다.
+C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\21021CDY_Pendulum_Simulation\Pendulum.cpp(82): warning C4172: 지역 변수 또는 임시: pos의 주소를 반환하고 있습니다.
+  All 71 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  코드를 생성했습니다.
+  21021CDY_Pendulum_Simulation.vcxproj -> C:\Users\최도윤\Desktop\Mines\프로그램\21021\21021CDY_Pendulum_Simulation\x64\Release\21021CDY_Pendulum_Simulation.exe
